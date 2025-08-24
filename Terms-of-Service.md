@@ -1,5 +1,5 @@
 # 📑 Kaeru – Terms of Service (ToS)
-###### Last Updated: 24 Aug 2025
+> Last Updated: 24 Aug 2025
 1. Acceptance of Terms
 By using Kaeru (“the Bot”), you agree to these Terms of Service. If you do not agree, you may not use the Bot.
 2. Eligibility
